@@ -108,3 +108,23 @@ You can connect to the database to see the archiving. Minio is also available if
 | Name           | Command                                                                    | username   | password               |
 |----------------|----------------------------------------------------------------------------|------------|------------------------|
 | Postgres       | `kubectl -n postgres port-forward --address 0.0.0.0 svc/postgres 5432:5432`| `postgres` | `sup3rs3cr3tp4ssw0rd1` |
+
+## Help and support
+
+### Argo Workflows support
+
+[Pipekit](https://pipekit.io/?utm_campaign=workflow-archiving-test) employs maintainers of Argo Workflows, including a project lead maintainer (see the [Argo maintainers list](https://github.com/argoproj/argoproj/blob/main/MAINTAINERS.md)).
+Our team provides professional support for companies running Argo Workflows: we help platform teams tune pipeline performance, fix upstream bugs, and make faster technical decisions.
+Learn more at [pipekit.io/services](https://pipekit.io/services?utm_campaign=workflow-archiving-test).
+
+For the open source project:
+
+* [Argo Workflows documentation](https://argo-workflows.readthedocs.io/)
+* [Argo Workflows on GitHub](https://github.com/argoproj/argo-workflows)
+* [Join the Argo Slack](https://argoproj.github.io/community/join-slack)
+
+### About Pipekit
+
+Pipekit is the control plane for Argo Workflows.
+Platform teams use Pipekit to manage data and CI pipelines at scale, while giving developers self-serve access to Argo.
+Try it at [pipekit.io/signup](https://pipekit.io/signup?utm_campaign=workflow-archiving-test).
